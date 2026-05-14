@@ -1,0 +1,10 @@
+{
+  "Name": "StardewHelloWorld",
+  "Author": "Test",
+  "Version": "1.0.0",
+  "Description": "A Basic Hello World",
+  "UniqueID": "Test.StardewHelloWorld",
+  "EntryDll": "StardewHelloWorld.dll",
+  "MinimumApiVersion": "4.0.0",
+  "UpdateKeys": []
+}
